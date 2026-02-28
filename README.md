@@ -1,0 +1,1 @@
+Console-based Marksheet Generator using Python that takes student details and subject marks as input, calculates total and percentage, assigns division based on criteria, and displays a formatted result.
